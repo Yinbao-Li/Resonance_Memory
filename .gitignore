@@ -1,0 +1,48 @@
+# Whitelist: this working directory also holds checkpoints, data, logs, internal notes and other research
+# lines. Only the files listed below are part of the public repository. To add a file, add a "!" line.
+/*
+/*/
+
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/assets/
+!/kernels/
+
+# model and tasks
+!/models.py
+!/tasks.py
+
+# training
+!/train.py
+!/train_lm.py
+!/run_queue.py
+!/lm_data.py
+!/prep_fineweb.py
+
+# evaluation and analysis
+!/eval_recall.py
+!/eval_longrecall.py
+!/eval_downstream.py
+!/bandwidth_lm.py
+!/ablate_heads.py
+!/coherence_theory.py
+!/decay_horizon.py
+!/measure_dt.py
+!/probe_d1.py
+!/diag_ctx.py
+!/bench_eff.py
+!/summarize.py
+
+# figures
+!/plot_architecture.py
+!/plot_coherence2.py
+!/plot_curves.py
+!/plot_fair.py
+!/plot_probe.py
+
+# never, even inside whitelisted folders
+__pycache__/
+*.pyc
+*.pt
+*.bak
